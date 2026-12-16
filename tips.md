@@ -18,6 +18,12 @@
 - [2026-11-05] [코딩 에이전트 5~6개에 각자 Git worktree를 주고 구현·테스트·PR을 맡기고, 사람은 설계와 검증에 집중](https://x.com/GeekNewsHada/status/2118151300907245632) — @GeekNewsHada
 - [2026-11-05] [10월에 나온 오픈 LLM 아키텍처 10종 비교 (GQA·SWA 등 어텐션 구성)](https://x.com/rasbt/status/2117637894315626719) — @rasbt
 - [2026-11-05] [Claude Team·Enterprise 관리자가 회사 플러그인 자동 연결을 켜면 팀원은 따로 로그인할 필요 없음](https://x.com/bcherny/status/2117693181651542387) — @bcherny
+- [2026-12-16] [코딩 에이전트용 SDLC 재설계 프롬프트: 반복 지적은 아키텍처 > 타입·린터·CI > 에이전트 규칙 > 리뷰 코멘트 순으로 최대한 위로 올려 강제하고, 에이전트가 앱을 직접 띄워 결과를 확인할 검증 경로를 하나 만든다](https://x.com/ericzakariasson/status/2132605256504955043) — @ericzakariasson
+- [2026-12-16] [Anthropic 엔지니어링 글 20편 읽기 목록: 에이전트 설계 패턴·도구 설계·장시간 하네스·샌드박싱·대규모 운영 5장 (anthropic.com/engineering)](https://x.com/kaigooddev/status/2132323085982531818) — @kaigooddev
+- [2026-12-16] [두 모델 분업 코딩 (중국어): 설계는 Neon 초안→Astra 검토→Neon 확정, 구현은 Astra(high), 검수는 Neon과 Astra(xhigh) 두 갈래로 하되 "막는 버그가 없으면 통과"라고 기준을 못 박는다](https://x.com/fankaishuoai/status/2132725679171187102) — @fankaishuoai
+- [2026-12-16] [코딩 에이전트는 내 권한으로 돌아 .env와 SSH 키도 읽는다: .env에는 1Password 참조만 두고 실행 시점에 키를 불러오며, 에이전트에는 비밀 파일 접근 거부 규칙이나 샌드박스를 건다](https://x.com/GeekNewsHada/status/2132707285042708548) — @GeekNewsHada
+- [2026-12-16] [AI가 짠 코드를 실행하기 전에 특정 입력의 결과와 장애 시 실패 방식을 먼저 예측하고 실제와 비교해 이해도를 확인한다](https://x.com/GeekNewsHada/status/2133029703472775241) — @GeekNewsHada
+- [2026-12-16] [에이전트 PR 운영: 작업 종류별로 열어 둘 PR 상한을 두고, 자동 병합은 코드만 보고 쓴 변경 설명과 원래 PR 설명의 일치도를 다른 에이전트가 채점해 A등급만 후보로](https://x.com/GeekNewsHada/status/2133022053775347873) — @GeekNewsHada
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
@@ -30,5 +36,6 @@
 - [2026-11-05] [120~200달러짜리 오픈소스 6족 로봇: 다리당 서보 3개, 18자유도, 3D 프린팅 부품](https://x.com/techniahqrobot/status/2117851633014943780) — @techniahqrobot
 - [2026-11-05] [MABEL: 부품비 8,000달러 오픈소스 모바일 양팔 로봇, 하드웨어·펌웨어·원격조작·학습 코드 전부 공개](https://x.com/thejerrycheng/status/2117980190840127637) — @thejerrycheng
 - [2026-11-05] [6개월 로보틱스 엔지니어 로드맵: 전자→MCU·모터→CAD→ROS 2→제어·인식 수학→로봇 학습, 달마다 실습과 마일스톤, 자료 100여 개 (아티클, 한국어 요약은 골라 온 글에)](https://x.com/DeRonin_/status/2095180126359105955) — @DeRonin\_
+- [2026-12-16] [로보틱스 학습 데이터 시장 구조: 수집 방식 6가지의 가치 순서, 구매자 3유형, 공급 5층, 주문 절차(사양서→파일럿→동의·권리→QC), 납품 형식 LeRobot·MCAP·HDF5·WebDataset (아티클, 한국어 요약은 골라 온 글에)](https://x.com/Alisvolatprop12/status/2133068747082723483) — @Alisvolatprop12
 
 ## Insights
