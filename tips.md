@@ -24,6 +24,8 @@
 - [2026-12-16] [코딩 에이전트는 내 권한으로 돌아 .env와 SSH 키도 읽는다: .env에는 1Password 참조만 두고 실행 시점에 키를 불러오며, 에이전트에는 비밀 파일 접근 거부 규칙이나 샌드박스를 건다](https://x.com/GeekNewsHada/status/2132707285042708548) — @GeekNewsHada
 - [2026-12-16] [AI가 짠 코드를 실행하기 전에 특정 입력의 결과와 장애 시 실패 방식을 먼저 예측하고 실제와 비교해 이해도를 확인한다](https://x.com/GeekNewsHada/status/2133029703472775241) — @GeekNewsHada
 - [2026-12-16] [에이전트 PR 운영: 작업 종류별로 열어 둘 PR 상한을 두고, 자동 병합은 코드만 보고 쓴 변경 설명과 원래 PR 설명의 일치도를 다른 에이전트가 채점해 A등급만 후보로](https://x.com/GeekNewsHada/status/2133022053775347873) — @GeekNewsHada
+- [2026-12-18] [AI/ML 논문 글쓰기·그림 원칙을 마크다운 두 파일로 정리한 가이드 (zlab-princeton-internal의 writing-guide·figure-guide 저장소), 에이전트에 그대로 읽혀도 된다](https://x.com/liuzhuang1234/status/2133331389726736708) — @liuzhuang1234
+- [2026-12-18] [AI 티 빼기 (중국어): DeepSeek 공식 저장소 deepseek-harness의 글쓰기 스킬 dsh-prose-standard를 에이전트에 읽히고, 내 과거 글투를 반영한 개인 스킬로 다시 만들게 한다](https://x.com/bei351009016/status/2133252214999093594) — @bei351009016
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
@@ -37,5 +39,8 @@
 - [2026-11-05] [MABEL: 부품비 8,000달러 오픈소스 모바일 양팔 로봇, 하드웨어·펌웨어·원격조작·학습 코드 전부 공개](https://x.com/thejerrycheng/status/2117980190840127637) — @thejerrycheng
 - [2026-11-05] [6개월 로보틱스 엔지니어 로드맵: 전자→MCU·모터→CAD→ROS 2→제어·인식 수학→로봇 학습, 달마다 실습과 마일스톤, 자료 100여 개 (아티클, 한국어 요약은 골라 온 글에)](https://x.com/DeRonin_/status/2095180126359105955) — @DeRonin\_
 - [2026-12-16] [로보틱스 학습 데이터 시장 구조: 수집 방식 6가지의 가치 순서, 구매자 3유형, 공급 5층, 주문 절차(사양서→파일럿→동의·권리→QC), 납품 형식 LeRobot·MCAP·HDF5·WebDataset (아티클, 한국어 요약은 골라 온 글에)](https://x.com/Alisvolatprop12/status/2133068747082723483) — @Alisvolatprop12
+- [2026-12-18] [SO-100/101 로봇 팔용 오픈소스 MCP 서버(@IliaLarchenko 제작)로 Claude Desktop·Cursor에서 말로 로봇 팔을 움직인다, 미세조정 없이 카메라 영상만 사용](https://x.com/josedevau/status/2133011172269985966) — @josedevau
+- [2026-12-18] [Optimist: 3만 시간 데이터로 학습한 양팔 조작 정책, 가중치·학습 코드·데이터 파이프라인 전부 공개, 내 로봇에 시연이나 미세조정 없이 바로 시도](https://x.com/maxsobolmark/status/2133250352103481575) — @maxsobolmark
+- [2026-12-18] [로봇 RL은 시뮬레이션에서 도메인 랜덤화로 키우고 실제 RL은 손재주 적응에만 조금 섞는다, 실제 로봇 RL은 오프라인으로 시작해 자원이 늘면 온라인으로 (아티클, 한국어 요약은 골라 온 글에)](https://x.com/embodianalysis/status/2133268466081861723) — @embodianalysis
 
 ## Insights
