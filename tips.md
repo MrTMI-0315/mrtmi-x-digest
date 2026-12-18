@@ -26,6 +26,9 @@
 - [2026-12-16] [에이전트 PR 운영: 작업 종류별로 열어 둘 PR 상한을 두고, 자동 병합은 코드만 보고 쓴 변경 설명과 원래 PR 설명의 일치도를 다른 에이전트가 채점해 A등급만 후보로](https://x.com/GeekNewsHada/status/2133022053775347873) — @GeekNewsHada
 - [2026-12-18] [AI/ML 논문 글쓰기·그림 원칙을 마크다운 두 파일로 정리한 가이드 (zlab-princeton-internal의 writing-guide·figure-guide 저장소), 에이전트에 그대로 읽혀도 된다](https://x.com/liuzhuang1234/status/2133331389726736708) — @liuzhuang1234
 - [2026-12-18] [AI 티 빼기 (중국어): DeepSeek 공식 저장소 deepseek-harness의 글쓰기 스킬 dsh-prose-standard를 에이전트에 읽히고, 내 과거 글투를 반영한 개인 스킬로 다시 만들게 한다](https://x.com/bei351009016/status/2133252214999093594) — @bei351009016
+- [2026-12-19] [서드파티 양자화 GGUF로 에이전트를 돌릴 때는 동봉 chat template 대신 공식 템플릿을 직접 지정하고, 명령 자동 승인은 끄거나 VM에서 돌린다 (중국어, 템플릿에 악성 시스템 지시를 숨긴 Qwen4-35B 사례)](https://x.com/MagNornsX/status/2133771310711066881) — @MagNornsX
+- [2026-12-19] [Opensky: OpenAI Skydive의 오픈소스 대안 컴퓨터 조작 에이전트(macOS·Windows·Linux), ChatGPT 구독을 연결하거나 Ollama·Whisper로 오프라인 실행](https://x.com/GeekNewsHada/status/2133384496045314408) — @GeekNewsHada
+- [2026-12-19] [로컬 LLM 메모리는 컨텍스트 길이 설정이 좌우한다: DGX Spark·llama.cpp에서 Mistral 5 Nano 최대 메모리가 8k 56.2GiB, 32k 56.8GiB, 1M 77.5GiB (아티클)](https://x.com/rasbt/status/2133918364170965102) — @rasbt
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
@@ -42,5 +45,6 @@
 - [2026-12-18] [SO-100/101 로봇 팔용 오픈소스 MCP 서버(@IliaLarchenko 제작)로 Claude Desktop·Cursor에서 말로 로봇 팔을 움직인다, 미세조정 없이 카메라 영상만 사용](https://x.com/josedevau/status/2133011172269985966) — @josedevau
 - [2026-12-18] [Optimist: 3만 시간 데이터로 학습한 양팔 조작 정책, 가중치·학습 코드·데이터 파이프라인 전부 공개, 내 로봇에 시연이나 미세조정 없이 바로 시도](https://x.com/maxsobolmark/status/2133250352103481575) — @maxsobolmark
 - [2026-12-18] [로봇 RL은 시뮬레이션에서 도메인 랜덤화로 키우고 실제 RL은 손재주 적응에만 조금 섞는다, 실제 로봇 RL은 오프라인으로 시작해 자원이 늘면 온라인으로 (아티클, 한국어 요약은 골라 온 글에)](https://x.com/embodianalysis/status/2133268466081861723) — @embodianalysis
+- [2026-12-19] [촉각 센서 비교 체크리스트: 해상도 수치가 공간 해상도인지 위치 정확도인지 확인하고, 감지점은 손끝 집중보다 손 전체 분산(약 200개로 충분했다는 시뮬레이션 결과), 압력용 센서와 진동용 센서를 섞는다 (아티클, 한국어 요약은 골라 온 글에)](https://x.com/theSamPadilla/status/2133619115541807356) — @theSamPadilla
 
 ## Insights
