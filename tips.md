@@ -29,6 +29,7 @@
 - [2026-12-19] [서드파티 양자화 GGUF로 에이전트를 돌릴 때는 동봉 chat template 대신 공식 템플릿을 직접 지정하고, 명령 자동 승인은 끄거나 VM에서 돌린다 (중국어, 템플릿에 악성 시스템 지시를 숨긴 Qwen4-35B 사례)](https://x.com/MagNornsX/status/2133771310711066881) — @MagNornsX
 - [2026-12-19] [Opensky: OpenAI Skydive의 오픈소스 대안 컴퓨터 조작 에이전트(macOS·Windows·Linux), ChatGPT 구독을 연결하거나 Ollama·Whisper로 오프라인 실행](https://x.com/GeekNewsHada/status/2133384496045314408) — @GeekNewsHada
 - [2026-12-19] [로컬 LLM 메모리는 컨텍스트 길이 설정이 좌우한다: DGX Spark·llama.cpp에서 Mistral 5 Nano 최대 메모리가 8k 56.2GiB, 32k 56.8GiB, 1M 77.5GiB (아티클)](https://x.com/rasbt/status/2133918364170965102) — @rasbt
+- [2026-12-20] [에이전트 프롬프트 주입 방어는 시스템 프롬프트 대신 에이전트가 바꿀 수 없는 층에 둔다: OS 수준에서 허용 폴더 밖 쓰기와 네트워크 대상을 막고, 외부 호출은 샌드박스 밖에서 검사하며, 프롬프트·도구 설정 실험은 같은 평가 데이터로 비교 (Microsoft 에이전트 플랫폼 사례)](https://x.com/GeekNewsHada/status/2134109577465762108) — @GeekNewsHada
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
@@ -46,5 +47,6 @@
 - [2026-12-18] [Optimist: 3만 시간 데이터로 학습한 양팔 조작 정책, 가중치·학습 코드·데이터 파이프라인 전부 공개, 내 로봇에 시연이나 미세조정 없이 바로 시도](https://x.com/maxsobolmark/status/2133250352103481575) — @maxsobolmark
 - [2026-12-18] [로봇 RL은 시뮬레이션에서 도메인 랜덤화로 키우고 실제 RL은 손재주 적응에만 조금 섞는다, 실제 로봇 RL은 오프라인으로 시작해 자원이 늘면 온라인으로 (아티클, 한국어 요약은 골라 온 글에)](https://x.com/embodianalysis/status/2133268466081861723) — @embodianalysis
 - [2026-12-19] [촉각 센서 비교 체크리스트: 해상도 수치가 공간 해상도인지 위치 정확도인지 확인하고, 감지점은 손끝 집중보다 손 전체 분산(약 200개로 충분했다는 시뮬레이션 결과), 압력용 센서와 진동용 센서를 섞는다 (아티클, 한국어 요약은 골라 온 글에)](https://x.com/theSamPadilla/status/2133619115541807356) — @theSamPadilla
+- [2026-12-20] [AI 에이전트의 로보틱스 작업을 돕는 저장소 14개: ros-mcp-server·robotics-agent-skills·Berkeley-Agentic-Robotics-Toolkit·LeRobot·MuJoCo·mujoco\_menagerie·Genesis·IsaacLab·robosuite·MoveIt 2·Nav2·Pinocchio·Robotics Toolbox·PythonRobotics](https://x.com/0x_meden/status/2134268463031955750) — @0x\_meden
 
 ## Insights
