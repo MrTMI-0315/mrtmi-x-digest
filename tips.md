@@ -30,6 +30,10 @@
 - [2026-12-19] [Opensky: OpenAI Skydive의 오픈소스 대안 컴퓨터 조작 에이전트(macOS·Windows·Linux), ChatGPT 구독을 연결하거나 Ollama·Whisper로 오프라인 실행](https://x.com/GeekNewsHada/status/2133384496045314408) — @GeekNewsHada
 - [2026-12-19] [로컬 LLM 메모리는 컨텍스트 길이 설정이 좌우한다: DGX Spark·llama.cpp에서 Mistral 5 Nano 최대 메모리가 8k 56.2GiB, 32k 56.8GiB, 1M 77.5GiB (아티클)](https://x.com/rasbt/status/2133918364170965102) — @rasbt
 - [2026-12-20] [에이전트 프롬프트 주입 방어는 시스템 프롬프트 대신 에이전트가 바꿀 수 없는 층에 둔다: OS 수준에서 허용 폴더 밖 쓰기와 네트워크 대상을 막고, 외부 호출은 샌드박스 밖에서 검사하며, 프롬프트·도구 설정 실험은 같은 평가 데이터로 비교 (Microsoft 에이전트 플랫폼 사례)](https://x.com/GeekNewsHada/status/2134109577465762108) — @GeekNewsHada
+- [2026-12-21] [에이전트에 "코드 절반 삭제"·"100배 빠르게" 같은 무모한 목표와 스스로 돌릴 벤치마크를 주고, 머지할 수 없는 거대 PR(3만 6,000줄)은 참고 자료로 삼아 다른 에이전트가 핵심만 추리게 한다: 실제 머지는 300줄 수정으로 재실행 4초대→1.5초 미만](https://x.com/GeekNewsHada/status/2134480150163300404) — @GeekNewsHada
+- [2026-12-21] [go-linux: Go 프로세스 안에서 데몬·루트·하이퍼바이저 없이 실제 Linux 커널을 부팅하고(M5 기준 23ms), 실행 중 프로세스까지 스냅샷해 2~3ms에 복원, 예: PostgreSQL 초기화 직후 환경을 여러 번 재사용](https://x.com/GeekNewsHada/status/2134450677326000441) — @GeekNewsHada
+- [2026-12-21] [로컬 에이전트 구성: Muse Glimmer 1.5(화면 조작, 상시 메모리 약 10GB) + Nemotron 3.5 Decision(판단 분리, 메모리 +2GB에 판단 시간 약 20%로) + Qwen VLM(8B→4B 양자화), 64GB 이상 Mac은 Glimmer 최대 출력 토큰을 2048→8192로 (일본어)](https://x.com/Frac_tart/status/2134441317178695718) — @Frac\_tart
+- [2026-12-21] [AI 영상 제작용 오픈소스 13개(HyperFrames·Manim·MoviePy·ComfyUI·Three.js·Blender MCP·Wan2.2·OpenCut·FFmpeg·LosslessCut·Fish Speech·Chatterbox·AudioCraft) 목록을 통째로 Codex에 붙여 넣고 설치·연동, 요청별 도구 자동 선택 규칙의 AGENTS.md 저장, 테스트 영상 제작까지 시키는 프롬프트 (일본어)](https://x.com/codexneo4/status/2134122549462135150) — @codexneo4
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
@@ -48,5 +52,6 @@
 - [2026-12-18] [로봇 RL은 시뮬레이션에서 도메인 랜덤화로 키우고 실제 RL은 손재주 적응에만 조금 섞는다, 실제 로봇 RL은 오프라인으로 시작해 자원이 늘면 온라인으로 (아티클, 한국어 요약은 골라 온 글에)](https://x.com/embodianalysis/status/2133268466081861723) — @embodianalysis
 - [2026-12-19] [촉각 센서 비교 체크리스트: 해상도 수치가 공간 해상도인지 위치 정확도인지 확인하고, 감지점은 손끝 집중보다 손 전체 분산(약 200개로 충분했다는 시뮬레이션 결과), 압력용 센서와 진동용 센서를 섞는다 (아티클, 한국어 요약은 골라 온 글에)](https://x.com/theSamPadilla/status/2133619115541807356) — @theSamPadilla
 - [2026-12-20] [AI 에이전트의 로보틱스 작업을 돕는 저장소 14개: ros-mcp-server·robotics-agent-skills·Berkeley-Agentic-Robotics-Toolkit·LeRobot·MuJoCo·mujoco\_menagerie·Genesis·IsaacLab·robosuite·MoveIt 2·Nav2·Pinocchio·Robotics Toolbox·PythonRobotics](https://x.com/0x_meden/status/2134268463031955750) — @0x\_meden
+- [2026-12-21] [STRING World: MuJoCo·Isaac Sim 대안으로 강체·연체·액체·기체·소리를 한 장면에서 실시간 결합하는 오픈소스 다중물리 시뮬레이터 (코드·논문 링크는 원문에)](https://x.com/ZhiCao01756604/status/2134114890662936598) — @ZhiCao01756604
 
 ## Insights
