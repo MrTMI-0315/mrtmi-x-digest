@@ -34,6 +34,9 @@
 - [2026-12-21] [go-linux: Go 프로세스 안에서 데몬·루트·하이퍼바이저 없이 실제 Linux 커널을 부팅하고(M5 기준 23ms), 실행 중 프로세스까지 스냅샷해 2~3ms에 복원, 예: PostgreSQL 초기화 직후 환경을 여러 번 재사용](https://x.com/GeekNewsHada/status/2134450677326000441) — @GeekNewsHada
 - [2026-12-21] [로컬 에이전트 구성: Muse Glimmer 1.5(화면 조작, 상시 메모리 약 10GB) + Nemotron 3.5 Decision(판단 분리, 메모리 +2GB에 판단 시간 약 20%로) + Qwen VLM(8B→4B 양자화), 64GB 이상 Mac은 Glimmer 최대 출력 토큰을 2048→8192로 (일본어)](https://x.com/Frac_tart/status/2134441317178695718) — @Frac\_tart
 - [2026-12-21] [AI 영상 제작용 오픈소스 13개(HyperFrames·Manim·MoviePy·ComfyUI·Three.js·Blender MCP·Wan2.2·OpenCut·FFmpeg·LosslessCut·Fish Speech·Chatterbox·AudioCraft) 목록을 통째로 Codex에 붙여 넣고 설치·연동, 요청별 도구 자동 선택 규칙의 AGENTS.md 저장, 테스트 영상 제작까지 시키는 프롬프트 (일본어)](https://x.com/codexneo4/status/2134122549462135150) — @codexneo4
+- [2026-12-22] [에이전트가 코드 찾느라 토큰의 40~60%를 쓰는 문제엔 Google의 오픈소스 SpannerCG: 저장소 간 함수·의존 관계 지도를 한 번 만들어 팀 전체가 공유하고, 호출자·변경 영향·관련 테스트를 에이전트가 직접 질의(입력 토큰 최대 50%, 도구 호출 최대 65% 감소)](https://x.com/mark_k/status/2134987138684899572) — @mark\_k
+- [2026-12-22] [에이전트 장기 기억은 요약하지 말고 원본 대화·도구 기록을 SQLite에 통째로 저장한 뒤 세션 조회·전문 검색·읽기 전용 SQL 도구만 준다(DolphinBench 85.7%·4.73달러 vs Mem0 70.7%·96.21달러), 요약은 원본의 목차로만 쓰는 L0 프로필·L1 요약/색인·L2 원본 3층 구조 (중국어)](https://x.com/meow2149/status/2134928609123111301) — @meow2149
+- [2026-12-22] [에이전트 학습 로드맵: Hello-Agents(중국어)나 Microsoft AI Agents for Beginners(영어) 중 주 과정 하나 → learn-claude-code로 Claude Code 같은 하네스 직접 구현 → awesome-llm-apps·agents-towards-production으로 프로젝트, 프레임워크는 마지막 (중국어)](https://x.com/Suercha007/status/2134838579549651205) — @Suercha007
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
@@ -53,5 +56,6 @@
 - [2026-12-19] [촉각 센서 비교 체크리스트: 해상도 수치가 공간 해상도인지 위치 정확도인지 확인하고, 감지점은 손끝 집중보다 손 전체 분산(약 200개로 충분했다는 시뮬레이션 결과), 압력용 센서와 진동용 센서를 섞는다 (아티클, 한국어 요약은 골라 온 글에)](https://x.com/theSamPadilla/status/2133619115541807356) — @theSamPadilla
 - [2026-12-20] [AI 에이전트의 로보틱스 작업을 돕는 저장소 14개: ros-mcp-server·robotics-agent-skills·Berkeley-Agentic-Robotics-Toolkit·LeRobot·MuJoCo·mujoco\_menagerie·Genesis·IsaacLab·robosuite·MoveIt 2·Nav2·Pinocchio·Robotics Toolbox·PythonRobotics](https://x.com/0x_meden/status/2134268463031955750) — @0x\_meden
 - [2026-12-21] [STRING World: MuJoCo·Isaac Sim 대안으로 강체·연체·액체·기체·소리를 한 장면에서 실시간 결합하는 오픈소스 다중물리 시뮬레이터 (코드·논문 링크는 원문에)](https://x.com/ZhiCao01756604/status/2134114890662936598) — @ZhiCao01756604
+- [2026-12-22] [로봇 팔 입문 순서: SO-101(SO-ARM100 저장소, 부품 122달러) 3D 프린팅·조립 → LeRobot으로 큐브를 통에 넣는 시연을 5개 위치에서 녹화·학습 → ACT(작업당 시연 50개)·Diffusion Policy·OpenVLA·OpenPI·Isaac GR00T·Gym-HIL(사람 교정으로 학습)로 확장](https://x.com/tezzarc/status/2134765884757467316) — @tezzarc
 
 ## Insights
