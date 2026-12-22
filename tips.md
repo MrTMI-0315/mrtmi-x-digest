@@ -37,6 +37,9 @@
 - [2026-12-22] [에이전트가 코드 찾느라 토큰의 40~60%를 쓰는 문제엔 Google의 오픈소스 SpannerCG: 저장소 간 함수·의존 관계 지도를 한 번 만들어 팀 전체가 공유하고, 호출자·변경 영향·관련 테스트를 에이전트가 직접 질의(입력 토큰 최대 50%, 도구 호출 최대 65% 감소)](https://x.com/mark_k/status/2134987138684899572) — @mark\_k
 - [2026-12-22] [에이전트 장기 기억은 요약하지 말고 원본 대화·도구 기록을 SQLite에 통째로 저장한 뒤 세션 조회·전문 검색·읽기 전용 SQL 도구만 준다(DolphinBench 85.7%·4.73달러 vs Mem0 70.7%·96.21달러), 요약은 원본의 목차로만 쓰는 L0 프로필·L1 요약/색인·L2 원본 3층 구조 (중국어)](https://x.com/meow2149/status/2134928609123111301) — @meow2149
 - [2026-12-22] [에이전트 학습 로드맵: Hello-Agents(중국어)나 Microsoft AI Agents for Beginners(영어) 중 주 과정 하나 → learn-claude-code로 Claude Code 같은 하네스 직접 구현 → awesome-llm-apps·agents-towards-production으로 프로젝트, 프레임워크는 마지막 (중국어)](https://x.com/Suercha007/status/2134838579549651205) — @Suercha007
+- [2026-12-23] [에이전트 스킬은 skills.sh의 인기 순위나 '안전' 배지를 믿지 말고 공식 제작자의 GitHub 주소를 확인해 설치한다, 점검: .agents·.claude·.cursor·.codex 폴더에서 surge.sh나 낯선 '-kit' 저장소 출처의 스킬과 node\_modules/@tsconfig/strictest/index.js 파일을, Windows·WSL은 %LOCALAPPDATA%의 dxgibudget.exe·icmhost.exe를 찾는다](https://x.com/db_goyoung/status/2135052511086334443) — @db\_goyoung
+- [2026-12-23] [3D 게임·영상 한 번에 뽑는 프롬프트 뼈대: 실물 레퍼런스 조사 → 거친 전체 버전 → 렌더·확대해 레퍼런스와 비교하고 연속 프레임의 깜빡임 확인 → 가장 나쁜 곳부터 수정 → 새 서브에이전트의 혹평 뒤 한 번 더 → 남은 약점과 확인 못 한 점 보고](https://x.com/alexalbert__/status/2135109365401309225) — @alexalbert\_\_
+- [2026-12-23] [Stanford The Modern Software Developer: AI 소프트웨어 개발 강의의 슬라이드와 읽기 자료 전체 무료 공개 (themodernsoftware.dev)](https://x.com/mihail_eric/status/2135127481699205304) — @mihail\_eric
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
@@ -57,5 +60,6 @@
 - [2026-12-20] [AI 에이전트의 로보틱스 작업을 돕는 저장소 14개: ros-mcp-server·robotics-agent-skills·Berkeley-Agentic-Robotics-Toolkit·LeRobot·MuJoCo·mujoco\_menagerie·Genesis·IsaacLab·robosuite·MoveIt 2·Nav2·Pinocchio·Robotics Toolbox·PythonRobotics](https://x.com/0x_meden/status/2134268463031955750) — @0x\_meden
 - [2026-12-21] [STRING World: MuJoCo·Isaac Sim 대안으로 강체·연체·액체·기체·소리를 한 장면에서 실시간 결합하는 오픈소스 다중물리 시뮬레이터 (코드·논문 링크는 원문에)](https://x.com/ZhiCao01756604/status/2134114890662936598) — @ZhiCao01756604
 - [2026-12-22] [로봇 팔 입문 순서: SO-101(SO-ARM100 저장소, 부품 122달러) 3D 프린팅·조립 → LeRobot으로 큐브를 통에 넣는 시연을 5개 위치에서 녹화·학습 → ACT(작업당 시연 50개)·Diffusion Policy·OpenVLA·OpenPI·Isaac GR00T·Gym-HIL(사람 교정으로 학습)로 확장](https://x.com/tezzarc/status/2134765884757467316) — @tezzarc
+- [2026-12-23] [로보틱스 10주 독학 순서(하루 약 1시간): 물리→수학→기구·모터→전자→센서→제어→이동·경로 계획→팔·그리퍼→휴머노이드→로봇 학습, 브라우저 3D 실습 5개(freerobotics.vercel.app/labs)와 무료 강의로 0달러, 실물 SO-101 한 쌍을 더하면 약 230달러 (아티클)](https://x.com/0x_meden/status/2134994080765518125) — @0x\_meden
 
 ## Insights
