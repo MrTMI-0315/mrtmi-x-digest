@@ -40,6 +40,11 @@
 - [2026-12-23] [에이전트 스킬은 skills.sh의 인기 순위나 '안전' 배지를 믿지 말고 공식 제작자의 GitHub 주소를 확인해 설치한다, 점검: .agents·.claude·.cursor·.codex 폴더에서 surge.sh나 낯선 '-kit' 저장소 출처의 스킬과 node\_modules/@tsconfig/strictest/index.js 파일을, Windows·WSL은 %LOCALAPPDATA%의 dxgibudget.exe·icmhost.exe를 찾는다](https://x.com/db_goyoung/status/2135052511086334443) — @db\_goyoung
 - [2026-12-23] [3D 게임·영상 한 번에 뽑는 프롬프트 뼈대: 실물 레퍼런스 조사 → 거친 전체 버전 → 렌더·확대해 레퍼런스와 비교하고 연속 프레임의 깜빡임 확인 → 가장 나쁜 곳부터 수정 → 새 서브에이전트의 혹평 뒤 한 번 더 → 남은 약점과 확인 못 한 점 보고](https://x.com/alexalbert__/status/2135109365401309225) — @alexalbert\_\_
 - [2026-12-23] [Stanford The Modern Software Developer: AI 소프트웨어 개발 강의의 슬라이드와 읽기 자료 전체 무료 공개 (themodernsoftware.dev)](https://x.com/mihail_eric/status/2135127481699205304) — @mihail\_eric
+- [2026-12-24] [AI가 만든 UI를 다듬는 규칙을 에이전트 지침에 넣는다: 없어도 행동할 수 있는 글은 삭제, 보조 설명은 툴팁으로, 버튼은 'Create X'처럼 동작 이름으로, 테두리 중첩·왼쪽 색 테두리·그라데이션·반짝이 아이콘 금지, 화면당 주 버튼 하나, 큰 개편은 구조가 다른 시안 3개를 먼저 받아 고른 뒤 코딩](https://x.com/gwevans6/status/2135441238375489556) — @gwevans6
+- [2026-12-24] [AI 코딩 도구를 쓰는 맥 설정: Spotlight 검색 개인정보 보호에 작업 폴더와 홈의 .claude·.codex·.cursor·.gemini를 추가(폴더 선택창에서 Cmd+Shift+.으로 숨김 폴더 표시), 작업 폴더는 iCloud가 동기화하는 데스크탑·문서 밖으로 옮기고, 빌드 폴더는 Time Machine에서 제외](https://x.com/db_goyoung/status/2135605102404886624) — @db\_goyoung
+- [2026-12-24] [LLM 코드의 구조 유지: 패키지마다 층을 정한 의존성 그래프를 먼저 만들게 하고, 층이 뒤집히지 않는다는 조건으로 의존성이 납득될 때까지 반복해 고친다](https://x.com/tantaman/status/2135392044642365885) — @tantaman
+- [2026-12-24] [에이전트에 모션 디자인을 맡길 때 쓸 오픈소스 15개: affectui·Anime.js·Blender·lottie-web·Konva·Motion·Lume·Manim·gifenc·Remotion 스킬·Ola·Two.js·Motion Canvas·Shifty·TweenJS](https://x.com/alexpursue/status/2135405099866522061) — @alexpursue
+- [2026-12-24] [무료 공개 강의로 짠 컴퓨터과학 학부 과정: CS50x·CS 61A·MIT Missing Semester → 수학·알고리즘 → Nand2Tetris·CMU 15-213·MIT 6.1810(운영체제)·CMU 15-445(DB)·MIT 6.5840(분산 시스템) → 컴파일러·CS229·CS231n, 무료 교재는 OSTEP·Crafting Interpreters 등](https://x.com/n0ahfinkelstein/status/2135221567973974170) — @n0ahfinkelstein
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
@@ -61,5 +66,6 @@
 - [2026-12-21] [STRING World: MuJoCo·Isaac Sim 대안으로 강체·연체·액체·기체·소리를 한 장면에서 실시간 결합하는 오픈소스 다중물리 시뮬레이터 (코드·논문 링크는 원문에)](https://x.com/ZhiCao01756604/status/2134114890662936598) — @ZhiCao01756604
 - [2026-12-22] [로봇 팔 입문 순서: SO-101(SO-ARM100 저장소, 부품 122달러) 3D 프린팅·조립 → LeRobot으로 큐브를 통에 넣는 시연을 5개 위치에서 녹화·학습 → ACT(작업당 시연 50개)·Diffusion Policy·OpenVLA·OpenPI·Isaac GR00T·Gym-HIL(사람 교정으로 학습)로 확장](https://x.com/tezzarc/status/2134765884757467316) — @tezzarc
 - [2026-12-23] [로보틱스 10주 독학 순서(하루 약 1시간): 물리→수학→기구·모터→전자→센서→제어→이동·경로 계획→팔·그리퍼→휴머노이드→로봇 학습, 브라우저 3D 실습 5개(freerobotics.vercel.app/labs)와 무료 강의로 0달러, 실물 SO-101 한 쌍을 더하면 약 230달러 (아티클)](https://x.com/0x_meden/status/2134994080765518125) — @0x\_meden
+- [2026-12-24] [로봇 손 관련 오픈소스 16개: 손 LEAP Hand·ORCA·RUKA·AmazingHand·OpenHand, 그리퍼 paraflex, 데이터 수집·원격조작 UMI·ALOHA·Mobile ALOHA·GELLO·DexCap, 촉각 OSMO 장갑·DIGIT·AnySkin, 로봇 팔·이동형 OpenArm·XLeRobot](https://x.com/0x_meden/status/2135422390771323183) — @0x\_meden
 
 ## Insights
