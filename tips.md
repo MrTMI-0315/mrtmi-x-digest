@@ -45,6 +45,13 @@
 - [2026-12-24] [LLM 코드의 구조 유지: 패키지마다 층을 정한 의존성 그래프를 먼저 만들게 하고, 층이 뒤집히지 않는다는 조건으로 의존성이 납득될 때까지 반복해 고친다](https://x.com/tantaman/status/2135392044642365885) — @tantaman
 - [2026-12-24] [에이전트에 모션 디자인을 맡길 때 쓸 오픈소스 15개: affectui·Anime.js·Blender·lottie-web·Konva·Motion·Lume·Manim·gifenc·Remotion 스킬·Ola·Two.js·Motion Canvas·Shifty·TweenJS](https://x.com/alexpursue/status/2135405099866522061) — @alexpursue
 - [2026-12-24] [무료 공개 강의로 짠 컴퓨터과학 학부 과정: CS50x·CS 61A·MIT Missing Semester → 수학·알고리즘 → Nand2Tetris·CMU 15-213·MIT 6.1810(운영체제)·CMU 15-445(DB)·MIT 6.5840(분산 시스템) → 컴파일러·CS229·CS231n, 무료 교재는 OSTEP·Crafting Interpreters 등](https://x.com/n0ahfinkelstein/status/2135221567973974170) — @n0ahfinkelstein
+- [2026-12-25] [Claude Code 제작자의 사용법: verify 스킬을 .claude/skills/에 만들어 앱을 직접 띄워 확인하게 하고, docs/PRODUCT.md·DESIGN.md·SECURITY.md에 제품·디자인 원칙과 위협 모델을 적어 두며, 죽은 코드 삭제·불안정한 테스트 수정은 주간 루틴으로 돌린다](https://x.com/bcherny/status/2135821781680509089) — @bcherny
+- [2026-12-25] [여러 에이전트를 부리는 규칙: 위임은 한 층만 하고 사용자의 원래 말을 그대로 넘기며, 완료 보고 대신 실제 파일을 검수하고, 일이 하나뿐이면 위임하지 않는다 (중국어 아티클, 한국어 요약은 골라 온 글에)](https://x.com/Shijie_MiniMax/status/2135958034560291222) — @Shijie\_MiniMax
+- [2026-12-25] [Claude 5.6 API로 JSON을 받을 때는 HTTP 200만 믿지 말고 응답마다 stop\_reason이 schema\_enforcement\_failed인지 확인한다: 공식 SDK도 자동으로 재시도하지 않는다](https://x.com/GeekNewsHada/status/2135919442873950487) — @GeekNewsHada
+- [2026-12-25] [조사 에이전트의 날조를 막는 프롬프트 규칙: 출처 없는 사실 금지, 모든 발견은 Proven·Probable·Possible·Unresolved·Disproven으로 등급과 이유 표시, 못 찾았다고 하기 전에 확인한 범위 명시 (가족사 조사용 전체 프롬프트는 아티클에)](https://x.com/atticoos/status/2135785481103090090) — @atticoos
+- [2026-12-25] [AI로 아이 가르치기: 하루 15분(예제 3분·함께 풀기 8분·혼자 풀기 4분), 학생용과 부모용 종이를 따로 만들고, 점수 대신 정답까지 필요했던 힌트 횟수를 기록해 다음 주 문제를 정한다 (중국어)](https://x.com/Stanleysobest/status/2136045562416025976) — @Stanleysobest
+- [2026-12-25] [LiteCa: 재학습 없이 영상·이미지 생성을 빠르게 하는 오픈소스, MiniMax-H3 기준 특징 캐시 메모리 19.56GB→0.39GB·생성 속도 약 3배, FLUX.1-dev·HunyuanVideo·Wan2.1·Qwen-Image 결과도 논문에 공개 (일본어)](https://x.com/kabumaru555/status/2135960408800571421) — @kabumaru555
+- [2026-12-25] [Codex로 게임 효과음을 만들 때 비트나 효과음 녹음을 참고로 주면 소리를 더 세밀하게 조절할 수 있다, 입으로 낸 소리도 가능](https://x.com/trq212/status/2135902019483480122) — @trq212
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
@@ -67,5 +74,9 @@
 - [2026-12-22] [로봇 팔 입문 순서: SO-101(SO-ARM100 저장소, 부품 122달러) 3D 프린팅·조립 → LeRobot으로 큐브를 통에 넣는 시연을 5개 위치에서 녹화·학습 → ACT(작업당 시연 50개)·Diffusion Policy·OpenVLA·OpenPI·Isaac GR00T·Gym-HIL(사람 교정으로 학습)로 확장](https://x.com/tezzarc/status/2134765884757467316) — @tezzarc
 - [2026-12-23] [로보틱스 10주 독학 순서(하루 약 1시간): 물리→수학→기구·모터→전자→센서→제어→이동·경로 계획→팔·그리퍼→휴머노이드→로봇 학습, 브라우저 3D 실습 5개(freerobotics.vercel.app/labs)와 무료 강의로 0달러, 실물 SO-101 한 쌍을 더하면 약 230달러 (아티클)](https://x.com/0x_meden/status/2134994080765518125) — @0x\_meden
 - [2026-12-24] [로봇 손 관련 오픈소스 16개: 손 LEAP Hand·ORCA·RUKA·AmazingHand·OpenHand, 그리퍼 paraflex, 데이터 수집·원격조작 UMI·ALOHA·Mobile ALOHA·GELLO·DexCap, 촉각 OSMO 장갑·DIGIT·AnySkin, 로봇 팔·이동형 OpenArm·XLeRobot](https://x.com/0x_meden/status/2135422390771323183) — @0x\_meden
+- [2026-12-25] [Isaac Lab 사용자는 3.2 전에 옮길 준비를 한다: Isaac Sim·Kit 실행 경로, Kit 뷰어, isaacsim\_physx·isaacsim\_rtx 셀렉터가 3.1에서 폐기 예정이 됐고, Rerun 뷰어도 빠지니 Viser나 Newton 뷰어로 바꾼다](https://x.com/Alisvolatprop12/status/2135885988295819609) — @Alisvolatprop12
+- [2026-12-25] [MimicNow: 휴머노이드 동작 추종 정책을 RTX 5090 한 장으로 15분 만에 학습하는 코드 공개 (github.com/wangyenjen/MimicNow)](https://x.com/wangyenjen/status/2135813449661956421) — @wangyenjen
+- [2026-12-25] [로보틱스 무료 자료 6개: Modern Robotics(Northwestern)·MIT Underactuated Robotics·ROS 2 문서·Stanford CS237B·LeRobot·Isaac Lab, 순서는 로봇 수학 → 제어 → ROS 2 → 시뮬레이션 → 로봇 학습](https://x.com/sarthakforges/status/2135596250603172179) — @sarthakforges
+- [2026-12-25] [로봇 정책 A/B 시험 횟수 가늠(신뢰도 95%·검정력 90%): 성공률 94%→99%는 총 568회, 98%→99%는 6,206회, 99%→99.5%는 약 1만 2,510회](https://x.com/Rewkang/status/2135839414895210731) — @Rewkang
 
 ## Insights
