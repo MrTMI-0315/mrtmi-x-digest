@@ -52,6 +52,12 @@
 - [2026-12-25] [AI로 아이 가르치기: 하루 15분(예제 3분·함께 풀기 8분·혼자 풀기 4분), 학생용과 부모용 종이를 따로 만들고, 점수 대신 정답까지 필요했던 힌트 횟수를 기록해 다음 주 문제를 정한다 (중국어)](https://x.com/Stanleysobest/status/2136045562416025976) — @Stanleysobest
 - [2026-12-25] [LiteCa: 재학습 없이 영상·이미지 생성을 빠르게 하는 오픈소스, MiniMax-H3 기준 특징 캐시 메모리 19.56GB→0.39GB·생성 속도 약 3배, FLUX.1-dev·HunyuanVideo·Wan2.1·Qwen-Image 결과도 논문에 공개 (일본어)](https://x.com/kabumaru555/status/2135960408800571421) — @kabumaru555
 - [2026-12-25] [Codex로 게임 효과음을 만들 때 비트나 효과음 녹음을 참고로 주면 소리를 더 세밀하게 조절할 수 있다, 입으로 낸 소리도 가능](https://x.com/trq212/status/2135902019483480122) — @trq212
+- [2026-12-26] [웹 화면 기준을 에이전트에 심기: 공식 디자인 규범을 읽혀 DESIGN.md와 프런트엔드 스킬로 만들고, 수정할 때마다 렌더 화면을 캡처해 정렬·여백·모바일을 확인하게 한다. 개인 사이트·앱은 Apple HIG+Material 3, SaaS·대시보드는 IBM Carbon+Ant Design, 협업 도구는 Fluent 2+Atlassian (중국어, 프롬프트 전문은 원문에)](https://x.com/Jackmudr/status/2136139188940710142) — @Jackmudr
+- [2026-12-26] [사내 에이전트가 시작할 때 읽는 운영 문서는 가장 노련한 사람이 자기 말투로 직접 쓰고 관리한다, 대화 기록을 읽으며 계속 고치고 주니어는 그 문서를 쓰는 에이전트로 실행을 맡는다](https://x.com/Drachs1978/status/2136389810126549278) — @Drachs1978
+- [2026-12-26] [정답 없는 데이터 분석을 에이전트에 맡길 때는 표본을 일부러 회전·반전·늘인 합성 대조군을 만들어 원래대로 복원되는지 확인한 뒤 제출하게 한다 (한국어 요약은 골라 온 글에)](https://x.com/BrainsAndTennis/status/2135968063904440360) — @BrainsAndTennis
+- [2026-12-26] [Claude Code 대화 기록이 수 GB로 쌓이면 설정의 cleanupPeriodDays를 7로 낮춰 오래된 기록을 자동 정리한다, 기록이 지워지므로 남길 것은 먼저 백업](https://x.com/unjeon_auto/status/2135974982480282011) — @unjeon\_auto
+- [2026-12-26] [에이전트 샌드박스 선택 기준: 패키지 설치·DB·Docker Compose가 필요하면 별도 커널을 띄우는 Firecracker, 도구가 정해져 있거나 KVM 없는 클라우드 VM이면 gVisor(Kubernetes는 RuntimeClass로 적용)](https://x.com/GeekNewsHada/status/2136283698060521760) — @GeekNewsHada
+- [2026-12-26] [Horizon: X·Telegram·Reddit·GitHub·Hacker News·RSS를 모아 AI가 채점·중복 제거하고 매일 브리핑을 만드는 오픈소스 (github.com/Thysrael/Horizon, 중국어 글)](https://x.com/HYhongyu8/status/2136024832626368570) — @HYhongyu8
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
