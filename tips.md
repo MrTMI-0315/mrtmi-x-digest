@@ -58,6 +58,9 @@
 - [2026-12-26] [Claude Code 대화 기록이 수 GB로 쌓이면 설정의 cleanupPeriodDays를 7로 낮춰 오래된 기록을 자동 정리한다, 기록이 지워지므로 남길 것은 먼저 백업](https://x.com/unjeon_auto/status/2135974982480282011) — @unjeon\_auto
 - [2026-12-26] [에이전트 샌드박스 선택 기준: 패키지 설치·DB·Docker Compose가 필요하면 별도 커널을 띄우는 Firecracker, 도구가 정해져 있거나 KVM 없는 클라우드 VM이면 gVisor(Kubernetes는 RuntimeClass로 적용)](https://x.com/GeekNewsHada/status/2136283698060521760) — @GeekNewsHada
 - [2026-12-26] [Horizon: X·Telegram·Reddit·GitHub·Hacker News·RSS를 모아 AI가 채점·중복 제거하고 매일 브리핑을 만드는 오픈소스 (github.com/Thysrael/Horizon, 중국어 글)](https://x.com/HYhongyu8/status/2136024832626368570) — @HYhongyu8
+- [2026-12-27] [에이전트 샌드박스 설계: 작업 파일은 가상머신 밖에 늘 켜진 저장소로 두어 읽고 쓸 때 기계를 깨우지 않고, 연산은 도구 호출 때만 사양을 명시해 붙인다. 멈춘 프로세스 재개(resume)와 최신 파일로 새로 시작(attach)은 다른 명령으로 나눈다 (중국어 아티클, 한국어 요약은 골라 온 글에)](https://x.com/maxxu33/status/2136766146883752244) — @maxxu33
+- [2026-12-27] [퀀트 연구를 AI에 맡길 때는 Goldman Sachs의 오픈소스 GS Quant부터 읽히고 내 과거 시세로 통계·백테스트·위험 측정을 돌린다, 자체 시세와 일부 가격 산정은 기관 고객용 API 권한이 필요하다. 금융 SaaS라면 Legend·Reladomo·Tablasco (중국어, 저장소 10개와 프롬프트는 원문에)](https://x.com/Jackmudr/status/2136588296604241982) — @Jackmudr
+- [2026-12-27] [오픈 웨이트 모델 시험하기: 코딩 도구는 OpenCode로 고정하고 OpenRouter로 큰 모델을 바꿔 끼우거나 LM Studio로 로컬 모델을 연결한다, 비용은 하네스별 토큰 수와 입력 캐시 적중률까지 비교](https://x.com/GeekNewsHada/status/2136634665310290374) — @GeekNewsHada
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
@@ -84,5 +87,8 @@
 - [2026-12-25] [MimicNow: 휴머노이드 동작 추종 정책을 RTX 5090 한 장으로 15분 만에 학습하는 코드 공개 (github.com/wangyenjen/MimicNow)](https://x.com/wangyenjen/status/2135813449661956421) — @wangyenjen
 - [2026-12-25] [로보틱스 무료 자료 6개: Modern Robotics(Northwestern)·MIT Underactuated Robotics·ROS 2 문서·Stanford CS237B·LeRobot·Isaac Lab, 순서는 로봇 수학 → 제어 → ROS 2 → 시뮬레이션 → 로봇 학습](https://x.com/sarthakforges/status/2135596250603172179) — @sarthakforges
 - [2026-12-25] [로봇 정책 A/B 시험 횟수 가늠(신뢰도 95%·검정력 90%): 성공률 94%→99%는 총 568회, 98%→99%는 6,206회, 99%→99.5%는 약 1만 2,510회](https://x.com/Rewkang/status/2135839414895210731) — @Rewkang
+- [2026-12-27] [NVIDIA SimReady Assets: 물리 속성이 붙은 USD 3D 자산 3,285개, CC BY 4.0(출처를 표시하면 상업 이용 가능). 506GB를 다 받지 말고 에이전트에 검색 색인과 필요한 것만 받기, Blender·Three.js·Unity·Godot 변환을 맡는 스킬을 만들게 한다 (중국어, 프롬프트는 원문에)](https://x.com/Jackmudr/status/2136735296133734554) — @Jackmudr
+- [2026-12-27] [휴머노이드 학습용 저장소 16개: IsaacLab·mujoco\_playground·mujoco\_menagerie·legged\_gym·unitree\_rl\_gym·humanoid-gym·humanoid-bench·loco-mujoco·GMR·PHC·ASAP·human2humanoid·HOVER·holosoma·Isaac-GR00T·unitree\_sdk2](https://x.com/0x_meden/status/2136483829204324807) — @0x\_meden
+- [2026-12-27] [로보틱스 기초를 채울 YouTube 채널: 로봇 제작 James Bruton, 제어 이론 Brian Douglas, 수학 3Blue1Brown, 기계공학 The Efficient Engineer, 전자 ElectroBOOM, 컴퓨터과학 Computerphile](https://x.com/oprydai/status/2136596079600882057) — @oprydai
 
 ## Insights
