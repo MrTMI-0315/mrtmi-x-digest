@@ -61,6 +61,10 @@
 - [2026-12-27] [에이전트 샌드박스 설계: 작업 파일은 가상머신 밖에 늘 켜진 저장소로 두어 읽고 쓸 때 기계를 깨우지 않고, 연산은 도구 호출 때만 사양을 명시해 붙인다. 멈춘 프로세스 재개(resume)와 최신 파일로 새로 시작(attach)은 다른 명령으로 나눈다 (중국어 아티클, 한국어 요약은 골라 온 글에)](https://x.com/maxxu33/status/2136766146883752244) — @maxxu33
 - [2026-12-27] [퀀트 연구를 AI에 맡길 때는 Goldman Sachs의 오픈소스 GS Quant부터 읽히고 내 과거 시세로 통계·백테스트·위험 측정을 돌린다, 자체 시세와 일부 가격 산정은 기관 고객용 API 권한이 필요하다. 금융 SaaS라면 Legend·Reladomo·Tablasco (중국어, 저장소 10개와 프롬프트는 원문에)](https://x.com/Jackmudr/status/2136588296604241982) — @Jackmudr
 - [2026-12-27] [오픈 웨이트 모델 시험하기: 코딩 도구는 OpenCode로 고정하고 OpenRouter로 큰 모델을 바꿔 끼우거나 LM Studio로 로컬 모델을 연결한다, 비용은 하네스별 토큰 수와 입력 캐시 적중률까지 비교](https://x.com/GeekNewsHada/status/2136634665310290374) — @GeekNewsHada
+- [2026-12-28] [에이전트에 구현을 맡길 때 "내 프롬프트에 없던 취향·디자인 결정을 계속 목록으로 적고, 끝나면 각각 검토한 다른 선택지와 함께 보여 줘"를 덧붙인다](https://x.com/trq212/status/2136923689232855137) — @trq212
+- [2026-12-28] [오래된 코드베이스의 재발 방지 프롬프트: 과거 버그·회귀를 모두 살펴 미리 막았을 CI 검사를 만들게 하되, 타입·린트 같은 단순한 검사를 우선하고 과거 고장의 90%를 막을 때까지 반복시킨다](https://x.com/bcherny/status/2136982002243101156) — @bcherny
+- [2026-12-28] [Hugging Face 무료 강좌 12개(huggingface.co/learn): Python을 알고 에이전트를 만들려면 LLM Course → AI Agents Course → Context Course 순으로 듣고 Open-Source AI Cookbook 노트북을 내 문제에 맞게 고쳐 본다](https://x.com/mentalium_/status/2136873807772041293) — @mentalium\_
+- [2026-12-28] [Cinetic: Claude Code·Codex로 제품 출시 영상과 모션 그래픽을 만드는 오픈소스 스킬, 대본부터 음악에 맞춘 편집·검수까지 하고 고칠 수 있는 소스 코드도 준다](https://x.com/GeekNewsHada/status/2136620819677917338) — @GeekNewsHada
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
@@ -90,5 +94,8 @@
 - [2026-12-27] [NVIDIA SimReady Assets: 물리 속성이 붙은 USD 3D 자산 3,285개, CC BY 4.0(출처를 표시하면 상업 이용 가능). 506GB를 다 받지 말고 에이전트에 검색 색인과 필요한 것만 받기, Blender·Three.js·Unity·Godot 변환을 맡는 스킬을 만들게 한다 (중국어, 프롬프트는 원문에)](https://x.com/Jackmudr/status/2136735296133734554) — @Jackmudr
 - [2026-12-27] [휴머노이드 학습용 저장소 16개: IsaacLab·mujoco\_playground·mujoco\_menagerie·legged\_gym·unitree\_rl\_gym·humanoid-gym·humanoid-bench·loco-mujoco·GMR·PHC·ASAP·human2humanoid·HOVER·holosoma·Isaac-GR00T·unitree\_sdk2](https://x.com/0x_meden/status/2136483829204324807) — @0x\_meden
 - [2026-12-27] [로보틱스 기초를 채울 YouTube 채널: 로봇 제작 James Bruton, 제어 이론 Brian Douglas, 수학 3Blue1Brown, 기계공학 The Efficient Engineer, 전자 ElectroBOOM, 컴퓨터과학 Computerphile](https://x.com/oprydai/status/2136596079600882057) — @oprydai
+- [2026-12-28] [개인용 로봇 AI 실습 구성 (일본어): 계획은 Gemini Robotics ER API, 실행은 OpenVLA나 π0, 시뮬레이션은 MuJoCo Playground, 실물은 SO-101 같은 저가 로봇 팔. 설치 명령과 Open X-Embodiment 데이터 읽기 예제 포함](https://x.com/blackright0/status/2136972622638510163) — @blackright0
+- [2026-12-28] [로봇 정책 모델 저장소 16개: openpi·Isaac-GR00T·lerobot·gemini-robotics-sdk·openvla·openvla-oft·octo·RoboticsDiffusionTransformer·diffusion\_policy·act·3D-Diffusion-Policy·vjepa2·molmoact2·wall-x·unifolm-vla·starVLA](https://x.com/0x_meden/status/2136947367198736398) — @0x\_meden
+- [2026-12-28] [ESP32 보드 고르기 (중국어): 비전은 P4, 오프라인 AI·로봇은 S3, 듀얼밴드 Wi-Fi는 C5, 스마트홈은 C6, 저가 소형 기기는 C3. 프로젝트는 r/esp32·r/esp32projects에서 최신순으로 보고 댓글까지 확인한다](https://x.com/SIAxiom/status/2136795411390021911) — @SIAxiom
 
 ## Insights
