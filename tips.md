@@ -65,6 +65,10 @@
 - [2026-12-28] [오래된 코드베이스의 재발 방지 프롬프트: 과거 버그·회귀를 모두 살펴 미리 막았을 CI 검사를 만들게 하되, 타입·린트 같은 단순한 검사를 우선하고 과거 고장의 90%를 막을 때까지 반복시킨다](https://x.com/bcherny/status/2136982002243101156) — @bcherny
 - [2026-12-28] [Hugging Face 무료 강좌 12개(huggingface.co/learn): Python을 알고 에이전트를 만들려면 LLM Course → AI Agents Course → Context Course 순으로 듣고 Open-Source AI Cookbook 노트북을 내 문제에 맞게 고쳐 본다](https://x.com/mentalium_/status/2136873807772041293) — @mentalium\_
 - [2026-12-28] [Cinetic: Claude Code·Codex로 제품 출시 영상과 모션 그래픽을 만드는 오픈소스 스킬, 대본부터 음악에 맞춘 편집·검수까지 하고 고칠 수 있는 소스 코드도 준다](https://x.com/GeekNewsHada/status/2136620819677917338) — @GeekNewsHada
+- [2026-12-29] [맥에서 코딩 에이전트를 여럿 돌릴 때: 테스트가 남긴 Chrome 프로세스와 iOS 시뮬레이터를 끄고 SSD는 60~80GB를 비워 둔다. 용량이 안 돌아오면 Time Machine 로컬 스냅숏과 오래된 DerivedData를 확인한다. Claude Code의 cleanupPeriodDays를 7로 줄이면 /rewind용 파일 사본도 7일 만에 사라지니 주의 (일본어)](https://x.com/studio_yebisu/status/2137205964571095294) — @studio\_yebisu
+- [2026-12-29] [Tailscale로 AI 에이전트와 집 PC·NAS를 이었다면 Access controls부터 확인한다: 초기 설정은 모든 기기·포트 허용이다. 에이전트 기기에 전용 태그를 붙이고 규칙에서 필요한 포트(예: SSH 22번)만 연 뒤 Preview rules로 확인한다. 규칙 칸을 통째로 지우면 전체 허용으로 돌아갈 수 있다 (일본어, 점검 프롬프트는 원문에)](https://x.com/29meat_ai/status/2137087112495456510) — @29meat\_ai
+- [2026-12-29] [코딩 에이전트를 직접 만든다면 파일 도구를 read·write·edit 없이 Bash 하나로 줄여 본다: 편집 과제 120회를 모두 통과하면서 평균 입력 토큰이 모델별로 20~38% 줄었다](https://x.com/GeekNewsHada/status/2137390932454781251) — @GeekNewsHada
+- [2026-12-29] [Anarlog: 회의 봇 없이 녹음·받아쓰기·요약을 내 컴퓨터에서 처리하는 오픈소스 AI 노트, 애플 실리콘 맥에서는 Apple Speech로 한국어 실시간 받아쓰기가 된다](https://x.com/GeekNewsHada/status/2137347941786640630) — @GeekNewsHada
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
