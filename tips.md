@@ -69,6 +69,10 @@
 - [2026-12-29] [Tailscale로 AI 에이전트와 집 PC·NAS를 이었다면 Access controls부터 확인한다: 초기 설정은 모든 기기·포트 허용이다. 에이전트 기기에 전용 태그를 붙이고 규칙에서 필요한 포트(예: SSH 22번)만 연 뒤 Preview rules로 확인한다. 규칙 칸을 통째로 지우면 전체 허용으로 돌아갈 수 있다 (일본어, 점검 프롬프트는 원문에)](https://x.com/29meat_ai/status/2137087112495456510) — @29meat\_ai
 - [2026-12-29] [코딩 에이전트를 직접 만든다면 파일 도구를 read·write·edit 없이 Bash 하나로 줄여 본다: 편집 과제 120회를 모두 통과하면서 평균 입력 토큰이 모델별로 20~38% 줄었다](https://x.com/GeekNewsHada/status/2137390932454781251) — @GeekNewsHada
 - [2026-12-29] [Anarlog: 회의 봇 없이 녹음·받아쓰기·요약을 내 컴퓨터에서 처리하는 오픈소스 AI 노트, 애플 실리콘 맥에서는 Apple Speech로 한국어 실시간 받아쓰기가 된다](https://x.com/GeekNewsHada/status/2137347941786640630) — @GeekNewsHada
+- [2026-12-30] [프로젝트에 원칙 스킬 3개를 둔다: 결정 기준이 되는 오래갈 원칙(/design-principles), 프로젝트와 하위 시스템의 성공 측정 기준(/project-goals), 새 요청·아이디어를 원칙과 스킬에 비춰 실증하는 조사(/empirical-research). 처음엔 사람이 같이 다듬고 평가해 두면 에이전트가 대신 결정을 잘 내린다](https://x.com/poteto/status/2137630422595231887) — @poteto
+- [2026-12-30] [AI로 3D 모델을 고칠 때 `pip install opencv-python` 뒤 시각 검수를 맡긴다: 카메라·조명을 고정하고 실루엣 IoU, 차이 히트맵, 문제 부위 확대 비교, 정면·45도·측면·후면 합본을 매번 만들게 한다. 카메라를 옮기거나 가려서 점수를 올리지 못하게 하고, 검수용 시점 2~3개는 따로 떼어 두며, 계산은 로컬에서 하고 합본 1~2장만 모델에 보낸다 (중국어, 프롬프트는 원문에)](https://x.com/JamesDa55049936/status/2137798269770076571) — @JamesDa55049936
+- [2026-12-30] [Anubis: AI 크롤러에 시달리는 사이트라면 브라우저가 작업 증명(PoW) 퍼즐을 풀게 하는 오픈소스 봇 차단 도구를 앞에 둔다. 리눅스 커널 저장소는 하루 약 610만 건 요청 중 약 400만 건을 막았다](https://x.com/GeekNewsHada/status/2137718300989849729) — @GeekNewsHada
+- [2026-12-30] [Apple FLiTo: 애플 실리콘 맥의 로컬 데모로 사진 한 장에서 3D 물체를 만들고 GLB로 내보내 3D 편집 도구에서 쓴다. M5 Max 기준 평균 3.2초](https://x.com/GeekNewsHada/status/2137710373247893900) — @GeekNewsHada
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
