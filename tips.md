@@ -73,6 +73,9 @@
 - [2026-12-30] [AI로 3D 모델을 고칠 때 `pip install opencv-python` 뒤 시각 검수를 맡긴다: 카메라·조명을 고정하고 실루엣 IoU, 차이 히트맵, 문제 부위 확대 비교, 정면·45도·측면·후면 합본을 매번 만들게 한다. 카메라를 옮기거나 가려서 점수를 올리지 못하게 하고, 검수용 시점 2~3개는 따로 떼어 두며, 계산은 로컬에서 하고 합본 1~2장만 모델에 보낸다 (중국어, 프롬프트는 원문에)](https://x.com/JamesDa55049936/status/2137798269770076571) — @JamesDa55049936
 - [2026-12-30] [Anubis: AI 크롤러에 시달리는 사이트라면 브라우저가 작업 증명(PoW) 퍼즐을 풀게 하는 오픈소스 봇 차단 도구를 앞에 둔다. 리눅스 커널 저장소는 하루 약 610만 건 요청 중 약 400만 건을 막았다](https://x.com/GeekNewsHada/status/2137718300989849729) — @GeekNewsHada
 - [2026-12-30] [Apple FLiTo: 애플 실리콘 맥의 로컬 데모로 사진 한 장에서 3D 물체를 만들고 GLB로 내보내 3D 편집 도구에서 쓴다. M5 Max 기준 평균 3.2초](https://x.com/GeekNewsHada/status/2137710373247893900) — @GeekNewsHada
+- [2026-12-31] [에이전트가 매 턴 돌리는 검증을 가볍고 빠르게: 구현 내부를 검사하는 테스트와 실제와 다른 목을 지워 테스트 340개를 122개로 줄이니 CI가 102초에서 17.5초가 됐다. ESLint `--cache`를 켜면 반복 실행이 2초 안쪽이고, 대부분 규칙은 Oxlint로 넘긴다. 그래도 못 믿겠으면 fast-check 속성 테스트(Markdown 왕복 5,000건에서 엣지 케이스 8개), 동기화 경합은 TLA+로 클라이언트 2~3개만 모델링한다](https://x.com/BHolmesDev/status/2138010573598032078) — @BHolmesDev
+- [2026-12-31] [에이전트 하네스 팁: 컨텍스트(KV 캐시)는 100만 토큰보다 512K가 싸고 더 똑똑하다고 본다. 페이지 로딩 시간·번들 크기처럼 수치로 오르는 작업은 루프로 돌리고, 반복 작업은 모두 스킬로 만든 뒤 스킬 사용을 지켜보며 고치고, 리뷰·정리·테스트는 다른 에이전트에게 맡긴다](https://x.com/0xSero/status/2138228608631992394) — @0xSero
+- [2026-12-31] [TailRemote: 모니터 없는 Mac mini 같은 원격 PC에 0.5MB 앱만 설치하면 Tailscale·VPN·LAN 안에서 휴대폰 브라우저로 링크나 QR 코드를 열어 화면을 보고 조작한다. 중계 서버 없이 WebRTC로 직접 연결하고, 접속한 기기 화면 크기에 맞춰 가상 디스플레이 해상도를 바꾼다](https://x.com/GeekNewsHada/status/2138078012440719818) — @GeekNewsHada
 
 ## Robotics
 - [2026-11-04] [Feetech 서보 펌웨어 수정으로 SO-ARM 오차 35mm→10mm, repo 공개](https://x.com/robo_nine/status/2116978876333379720) — @robo\_nine
@@ -105,5 +108,7 @@
 - [2026-12-28] [개인용 로봇 AI 실습 구성 (일본어): 계획은 Gemini Robotics ER API, 실행은 OpenVLA나 π0, 시뮬레이션은 MuJoCo Playground, 실물은 SO-101 같은 저가 로봇 팔. 설치 명령과 Open X-Embodiment 데이터 읽기 예제 포함](https://x.com/blackright0/status/2136972622638510163) — @blackright0
 - [2026-12-28] [로봇 정책 모델 저장소 16개: openpi·Isaac-GR00T·lerobot·gemini-robotics-sdk·openvla·openvla-oft·octo·RoboticsDiffusionTransformer·diffusion\_policy·act·3D-Diffusion-Policy·vjepa2·molmoact2·wall-x·unifolm-vla·starVLA](https://x.com/0x_meden/status/2136947367198736398) — @0x\_meden
 - [2026-12-28] [ESP32 보드 고르기 (중국어): 비전은 P4, 오프라인 AI·로봇은 S3, 듀얼밴드 Wi-Fi는 C5, 스마트홈은 C6, 저가 소형 기기는 C3. 프로젝트는 r/esp32·r/esp32projects에서 최신순으로 보고 댓글까지 확인한다](https://x.com/SIAxiom/status/2136795411390021911) — @SIAxiom
+- [2026-12-31] [ARISE Harness: 코딩 에이전트가 로봇 조작 과제를 학습·신경망·시연 없이 Python 코드와 반복 자기 개선으로 풀게 하는 하네스. 과제 54개에서 과제당 추론 약 30분, 처음 보는 장면 500개 기준 평균 성공률 99.3% (github.com/YolandaXZhu/ARISE-harness)](https://x.com/YolandaXZhu/status/2138079670637940921) — @YolandaXZhu
 
 ## Insights
+- [2026-12-31] [다음 날 바로 몰입하려면 일을 거의 끝냈을 때 멈추고 퇴근한다: 아침에 남은 일을 마무리한 기세로 다음 작업까지 이어 간다. 급하지 않은 아이디어는 떠오를 때 메모만 하고, 흥분이 가라앉은 뒤 다시 읽어도 좋은 것만 실행한다](https://x.com/GeekNewsHada/status/2138100928591089700) — @GeekNewsHada
