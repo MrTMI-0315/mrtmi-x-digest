@@ -109,6 +109,7 @@
 - [2026-12-28] [로봇 정책 모델 저장소 16개: openpi·Isaac-GR00T·lerobot·gemini-robotics-sdk·openvla·openvla-oft·octo·RoboticsDiffusionTransformer·diffusion\_policy·act·3D-Diffusion-Policy·vjepa2·molmoact2·wall-x·unifolm-vla·starVLA](https://x.com/0x_meden/status/2136947367198736398) — @0x\_meden
 - [2026-12-28] [ESP32 보드 고르기 (중국어): 비전은 P4, 오프라인 AI·로봇은 S3, 듀얼밴드 Wi-Fi는 C5, 스마트홈은 C6, 저가 소형 기기는 C3. 프로젝트는 r/esp32·r/esp32projects에서 최신순으로 보고 댓글까지 확인한다](https://x.com/SIAxiom/status/2136795411390021911) — @SIAxiom
 - [2026-12-31] [ARISE Harness: 코딩 에이전트가 로봇 조작 과제를 학습·신경망·시연 없이 Python 코드와 반복 자기 개선으로 풀게 하는 하네스. 과제 54개에서 과제당 추론 약 30분, 처음 보는 장면 500개 기준 평균 성공률 99.3% (github.com/YolandaXZhu/ARISE-harness)](https://x.com/YolandaXZhu/status/2138079670637940921) — @YolandaXZhu
+- [2027-01-01] [로봇 위치 추정 오픈소스 16개: SLAM은 slam\_toolbox·cartographer·MASt3R-SLAM, 라이다·비주얼 오도메트리는 kiss-icp·LIO-SAM·FAST-LIVO2·VINS-Fusion, 센서 융합 robot\_localization, 최적화 gtsam, 지도 octomap·voxblox, 마커 apriltag, 보정 kalibr, 궤적 평가 evo](https://x.com/0x_meden/status/2138350175412453785) — @0x\_meden
 
 ## Insights
 - [2026-12-31] [다음 날 바로 몰입하려면 일을 거의 끝냈을 때 멈추고 퇴근한다: 아침에 남은 일을 마무리한 기세로 다음 작업까지 이어 간다. 급하지 않은 아이디어는 떠오를 때 메모만 하고, 흥분이 가라앉은 뒤 다시 읽어도 좋은 것만 실행한다](https://x.com/GeekNewsHada/status/2138100928591089700) — @GeekNewsHada
